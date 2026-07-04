@@ -1,0 +1,6 @@
+[submodule "backend"]
+	path = backend
+	url = https://github.com/Shreyash1601/Yatrasetu-backend.git
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/Shreyash1601/YatraSetu-frontend.git
